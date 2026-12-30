@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": ["enabled"],
+  "properties": {
+    "enabled": {
+      "type": "boolean",
+      "title": "Enable Rotating Shop",
+      "description": "Handle /shop, /quote, /buy in bound group chats and GM private shop management.",
+      "default": true,
+      "ui": {"control": "switch", "order": 10}
+    },
+    "shop_name": {
+      "type": "string",
+      "title": "Custom Shop Name (optional)",
+      "description": "Leave empty to use the localized catalog shop name.",
+      "default": "",
+      "ui": {"control": "text", "env": "SHOP_NAME", "order": 20}
+    },
+    "catalog_path": {
+      "type": "string",
+      "title": "Custom Catalog JSON Path (optional)",
+      "description": "Leave empty to use catalog.json inside this plugin's data directory.",
+      "default": "",
+      "ui": {"control": "text", "env": "SHOP_CATALOG_PATH", "order": 30}
+    }
+  }
+}
